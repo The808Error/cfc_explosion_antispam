@@ -20,7 +20,7 @@ function CFCExplosionAntispam.stopAllDamage( duration )
 
     timer.Simple( duration, function() stopAllDamage = false end )
 
-    for _, ent in pairs( ents.GetAll() ) do
+    for _, ent in ents.Iterator() do
         if IsValid( ent ) then
             ent:Extinguish()
         end
